@@ -15,7 +15,7 @@ Networks](https://en.wikipedia.org/wiki/Graph%20neural%20network)
 classification tasks. It is a useful tool to compare multiple methods on
 similar grounds. For additional information about the many possibilities
 that GraphFramEx offers, we refer the reader to the paper "[GraphFramEx:
-Towards Systematic Evaluation ofExplainability Methods for Graph Neural
+Towards Systematic Evaluation of Explainability Methods for Graph Neural
 Networks](https://arxiv.org/pdf/2206.09677.pdf)"
 
 ## Test your method
